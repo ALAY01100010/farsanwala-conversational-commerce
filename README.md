@@ -1,2 +1,5 @@
-# farsanwala-conversational-commerce
-Production-ready WhatsApp conversational commerce system with automated ordering, Razorpay payment integration, and real-time admin analytics.
+## License
+This project is proprietary software. Unauthorized use, copying, or distribution is prohibited.
+
+For licensing inquiries, contact: alaypatel026@gmail.com
+
